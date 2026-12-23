@@ -54,7 +54,7 @@
 ## Update Health
 | update_health_status | update_health_note | generated_at_new_york | run_context | github_run_url | latest_market_date | market_data_age_days | success_rate |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| warning | 4 檔資料落後。 | 2026-12-21T21:47:41-05:00 | github_actions | https://github.com/Dokal5/market-regime-monitor/actions/runs/50956980750 | 2026-12-21 | 0 | 100.00% |
+| warning | 4 檔資料落後。 | 2026-12-22T20:31:32-05:00 | github_actions | https://github.com/Dokal5/market-regime-monitor/actions/runs/51219004746 | 2026-12-21 | 1 | 100.00% |
 
 ## Data Quality
 | data source | latest market date | tickers with data | total tickers | success rate | missing | stale | limited history |
@@ -73,9 +73,9 @@
 | --- | --- | --- | --- | --- | --- |
 | Defense Drones | 18.55% | 17.40% | 1.35 | 51.00% | 20.00% |
 | Quantum Computing | 16.08% | 27.57% | 0.82 | 45.00% | 0.00% |
-| Space | 16.02% | 21.01% | 1.45 | 53.18% | 27.27% |
+| Space | 16.02% | 21.01% | 1.46 | 53.18% | 27.27% |
 | Adtech | 13.80% | 9.56% | 0.81 | 42.50% | 50.00% |
-| Semiconductors | 10.70% | 14.05% | 0.70 | 61.67% | 66.67% |
+| Semiconductors | 10.70% | 14.05% | 0.72 | 61.67% | 66.67% |
 
 ## Broad Strength Industries
 | industry_group | breadth_score | positive_5d_pct | positive_10d_pct | confirmed_signal_pct | strong_signal_pct | high_relative_volume_pct |
@@ -92,8 +92,8 @@
 | AVAV | AeroVironment Inc. | Defense Drones | 43.86% | 25.31% | 0.84 | true |
 | ORCL | Oracle Corporation | Cloud Software | 27.62% | 23.27% | 0.68 | false |
 | FLNC | Fluence Energy Inc. | Energy Storage | 30.12% | 22.67% | 0.59 | true |
-| AVGO | Broadcom Inc. | Semiconductors | 29.11% | 18.41% | 0.79 | true |
-| SATL | Satellogic Inc. | Space | 34.20% | 18.18% | 1.75 | true |
+| AVGO | Broadcom Inc. | Semiconductors | 29.11% | 18.41% | 0.80 | true |
+| SATL | Satellogic Inc. | Space | 34.20% | 18.18% | 1.77 | true |
 | ARM | Arm Holdings plc | Semiconductors | 28.18% | 17.48% | 0.73 | true |
 | BKSY | BlackSky Technology Inc. | Space | 31.74% | 15.71% | 1.10 | true |
 | PL | Planet Labs PBC | Space | 31.53% | 15.51% | 1.44 | true |
@@ -103,13 +103,13 @@
 ## Early Momentum Candidates
 | ticker | company_name | industry_group | return_3d | return_5d | return_10d | relative_volume |
 | --- | --- | --- | --- | --- | --- | --- |
-| ASTS | AST SpaceMobile Inc. | Space | 42.62% | 40.12% | 22.09% | 3.17 |
-| ONDS | Ondas Holdings Inc. | Defense Drones | 38.07% | 38.44% | 26.54% | 1.77 |
-| SATL | Satellogic Inc. | Space | 44.60% | 37.19% | 34.20% | 1.75 |
+| ASTS | AST SpaceMobile Inc. | Space | 42.62% | 40.12% | 22.09% | 3.18 |
+| ONDS | Ondas Holdings Inc. | Defense Drones | 38.07% | 38.44% | 26.54% | 1.78 |
+| SATL | Satellogic Inc. | Space | 44.60% | 37.19% | 34.20% | 1.77 |
 | FLNC | Fluence Energy Inc. | Energy Storage | 5.59% | 31.15% | 30.12% | 0.59 |
 | SPIR | Spire Global Inc. | Space | 30.46% | 30.46% | 22.45% | 1.26 |
 | ARM | Arm Holdings plc | Semiconductors | 15.46% | 29.82% | 28.18% | 0.73 |
-| RCAT | Red Cat Holdings Inc. | Defense Drones | 36.99% | 29.53% | 15.21% | 1.69 |
+| RCAT | Red Cat Holdings Inc. | Defense Drones | 36.99% | 29.53% | 15.21% | 1.70 |
 | IONQ | IonQ Inc. | Quantum Computing | 20.89% | 27.57% | 16.08% | 0.82 |
 | SMCI | Super Micro Computer Inc. | AI Infrastructure | 14.80% | 24.76% | 14.60% | 0.71 |
 | BKSY | BlackSky Technology Inc. | Space | 30.69% | 24.14% | 31.74% | 1.10 |
@@ -118,15 +118,15 @@
 | ticker | company_name | industry_group | return_10d | max_drawdown_10d | relative_volume |
 | --- | --- | --- | --- | --- | --- |
 | STEM | Stem Inc. | Energy Storage | -3.57% | -40.00% | 0.16 |
-| COIN | Coinbase Global Inc. | Fintech | -1.75% | -19.39% | 0.85 |
+| COIN | Coinbase Global Inc. | Fintech | -1.75% | -19.39% | 0.86 |
 | RDW | Redwire Corporation | Space | 2.87% | -18.87% | 1.34 |
 | DPRO | Draganfly Inc. | Defense Drones | -10.12% | -18.43% | 1.31 |
 | SMR | NuScale Power Corporation | Nuclear | -7.10% | -17.70% | 1.53 |
 | UEC | Uranium Energy Corp. | Nuclear | -4.74% | -16.25% | 0.88 |
 | SYM | Symbotic Inc. | Robotics Automation | -6.85% | -15.92% | 0.90 |
 | LUNR | Intuitive Machines Inc. | Space | 13.48% | -15.90% | 1.25 |
-| NBIS | Nebius Group N.V. | AI Infrastructure | 6.04% | -15.80% | 0.72 |
-| DELL | Dell Technologies Inc. | AI Infrastructure | 6.45% | -15.74% | 0.44 |
+| NBIS | Nebius Group N.V. | AI Infrastructure | 6.04% | -15.80% | 0.73 |
+| DELL | Dell Technologies Inc. | AI Infrastructure | 6.45% | -15.74% | 0.45 |
 
 ## Deterministic System Interpretation
 - The leading industry by 10 day return is Defense Drones at 18.55%.
