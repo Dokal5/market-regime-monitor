@@ -1,2 +1,2 @@
 generated_at_utc,generated_at_new_york,run_context,github_workflow,github_run_id,github_run_url,git_sha,latest_market_date,market_data_age_days,success_rate,missing_count,stale_count,limited_history_count,update_health_status,update_health_note
-2026-12-26T01:27:37+00:00,2026-12-25T20:27:37-05:00,github_actions,Daily Momentum Update,51877377060,https://github.com/Dokal5/market-regime-monitor/actions/runs/51877377060,bedba96e8228a117935211eb1b0cd693e16cab21,2026-12-24,1,1.000000,0,3,0,warning,3 檔資料落後。
+2026-12-29T03:50:19+00:00,2026-12-28T22:50:19-05:00,github_actions,Daily Momentum Update,52443868231,https://github.com/Dokal5/market-regime-monitor/actions/runs/52443868231,424688153f8f4d10e8f7dd389980e73ca34ad976,2026-12-28,0,1.000000,0,3,0,warning,3 檔資料落後。
