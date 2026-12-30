@@ -1,4 +1,4 @@
-# Market Regime Monitor Journal: 2026-12-28
+# Market Regime Monitor Journal: 2026-12-29
 
 ## Daily Brief
 ### 資料狀態
@@ -18,9 +18,9 @@
 - 主線偏廣：10 日報酬領先產業的廣度高於產業中位數。
 
 ### 輪動變化
-**改善最強：核能、資安、再生能源**
-- 排名或加速轉強：核能、資安、再生能源。
-- 排名轉弱：Quantum Computing、太空與衛星、國防無人機。
+**改善最強：資安、雲端軟體、核能**
+- 排名或加速轉強：資安、雲端軟體、核能。
+- 排名轉弱：太空與衛星、Quantum Computing、國防無人機。
 - 可能動能衰竭：12 個產業。
 
 ### 研究候選
@@ -44,17 +44,17 @@
 | AVGO | Semiconductors | Semiconductors | yellow | monitor | 產業狀態 neutral；產業風險 momentum_exhaustion | Fintech, Market ETFs, Defensive Healthcare | UNH (Defensive Healthcare), ISRG (Robotics Automation), NFLX (Consumer Platforms), HII (Defense), GD (Defense) |
 | NBIS | AI Infrastructure | AI Infrastructure | red | review_replacement | 已有 risk_warning；5 日報酬 -11.59%；相對產業 -4.38%；產業風險 momentum_exhaustion | Fintech, Market ETFs, Defensive Healthcare | UNH (Defensive Healthcare), ISRG (Robotics Automation), NFLX (Consumer Platforms), HII (Defense), GD (Defense) |
 | MRVL | Semiconductors | Semiconductors | red | review_replacement | 已有 risk_warning；5 日報酬 -7.59%；產業狀態 neutral；產業風險 momentum_exhaustion | Fintech, Market ETFs, Defensive Healthcare | UNH (Defensive Healthcare), ISRG (Robotics Automation), NFLX (Consumer Platforms), HII (Defense), GD (Defense) |
-| EWT | Market ETFs | Market ETFs | orange | watch_transition | 5 日報酬 -3.44%；相對產業 -2.43%；watch_status=avoid_for_now | Fintech, Market ETFs, Defensive Healthcare | UNH (Defensive Healthcare), ISRG (Robotics Automation), NFLX (Consumer Platforms), HII (Defense), GD (Defense) |
+| EWT | Market ETFs | Market ETFs | orange | watch_transition | 5 日報酬 -3.44%；相對產業 -2.42%；watch_status=avoid_for_now | Fintech, Market ETFs, Defensive Healthcare | UNH (Defensive Healthcare), ISRG (Robotics Automation), NFLX (Consumer Platforms), HII (Defense), GD (Defense) |
 
 ## Market Snapshot
 | latest market date | total tickers | tickers with data | early momentum count | confirmed momentum count | strong momentum count | risk warning count |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-28 | 131 | 131 | 25 | 50 | 0 | 25 |
+| 2026-12-29 | 131 | 131 | 25 | 50 | 0 | 25 |
 
 ## Update Health
 | update_health_status | update_health_note | generated_at_new_york | run_context | github_run_url | latest_market_date | market_data_age_days | success_rate |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| warning | 3 檔資料落後。 | 2026-12-28T22:50:19-05:00 | github_actions | https://github.com/Dokal5/market-regime-monitor/actions/runs/52443868231 | 2026-12-28 | 0 | 100.00% |
+| warning | 3 檔資料落後。 | 2026-12-29T21:01:41-05:00 | github_actions | https://github.com/Dokal5/market-regime-monitor/actions/runs/52659072281 | 2026-12-28 | 1 | 100.00% |
 
 ## Data Quality
 | data source | latest market date | tickers with data | total tickers | success rate | missing | stale | limited history |
@@ -94,7 +94,7 @@
 | ORCL | Oracle Corporation | Cloud Software | 21.13% | 12.12% | 0.42 | false |
 | ARM | Arm Holdings plc | Semiconductors | 19.22% | 11.57% | 0.44 | false |
 | GEV | GE Vernova Inc. | Renewables | 19.15% | 11.18% | 0.46 | false |
-| RCAT | Red Cat Holdings Inc. | Defense Drones | 17.70% | 9.94% | 1.62 | true |
+| RCAT | Red Cat Holdings Inc. | Defense Drones | 17.70% | 9.94% | 1.63 | true |
 | ASTS | AST SpaceMobile Inc. | Space | 10.83% | 8.74% | 0.92 | true |
 | DDOG | Datadog Inc. | Cloud Software | 17.65% | 8.65% | 0.31 | false |
 | SMCI | Super Micro Computer Inc. | AI Infrastructure | 23.86% | 8.13% | 0.64 | false |
@@ -103,7 +103,7 @@
 | ticker | company_name | industry_group | return_3d | return_5d | return_10d | relative_volume |
 | --- | --- | --- | --- | --- | --- | --- |
 | NFLX | Netflix Inc. | Consumer Platforms | 2.22% | 4.99% | 4.38% | 0.66 |
-| COIN | Coinbase Global Inc. | Fintech | 1.03% | 4.71% | 0.56% | 0.65 |
+| COIN | Coinbase Global Inc. | Fintech | 1.03% | 4.71% | 0.56% | 0.66 |
 | ISRG | Intuitive Surgical Inc. | Robotics Automation | 1.08% | 4.53% | 8.38% | 0.50 |
 | RTX | RTX Corporation | Defense | 1.65% | 4.24% | 2.04% | 0.66 |
 | LMT | Lockheed Martin Corporation | Defense | 1.44% | 3.73% | 2.17% | 0.55 |
@@ -117,14 +117,14 @@
 | ticker | company_name | industry_group | return_10d | max_drawdown_10d | relative_volume |
 | --- | --- | --- | --- | --- | --- |
 | STEM | Stem Inc. | Energy Storage | -9.09% | -53.33% | 0.10 |
-| IONQ | IonQ Inc. | Quantum Computing | 1.97% | -19.47% | 0.69 |
+| IONQ | IonQ Inc. | Quantum Computing | 1.97% | -19.47% | 0.74 |
 | ASTS | AST SpaceMobile Inc. | Space | 10.83% | -19.28% | 0.92 |
 | LUNR | Intuitive Machines Inc. | Space | 1.17% | -15.00% | 0.86 |
 | SATL | Satellogic Inc. | Space | 6.05% | -14.61% | 0.70 |
 | BKSY | BlackSky Technology Inc. | Space | 2.91% | -14.24% | 0.97 |
 | PL | Planet Labs PBC | Space | 2.36% | -14.21% | 0.66 |
 | TER | Teradyne Inc. | Robotics Automation | 1.01% | -13.66% | 0.81 |
-| MU | Micron Technology Inc. | Semiconductors | -1.37% | -13.19% | 0.64 |
+| MU | Micron Technology Inc. | Semiconductors | -1.37% | -13.19% | 0.65 |
 | NBIS | Nebius Group N.V. | AI Infrastructure | 11.35% | -12.38% | 0.60 |
 
 ## Deterministic System Interpretation
